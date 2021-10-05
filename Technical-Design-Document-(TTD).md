@@ -103,8 +103,10 @@ Selected Implementation 1 yaitu firebase karena belum ada solusi lain
 
 ## 4. Technical Design
 ### 4.1. Class Diagram
+![](https://github.com/YolandaOctaviane/IncrementalGame-Firebase/blob/Step-2/wiki%20image/Class%20diagram.jpg)
 
 ### 4.2. Activity Diagram
+![](https://github.com/YolandaOctaviane/IncrementalGame-Firebase/blob/Step-2/wiki%20image/Activity%20Diagram.png)
 
 ## 5. Administrative Data
 ### 5.1. Firebase
