@@ -109,7 +109,7 @@ Selected Implementation 1 yaitu firebase karena belum ada solusi lain
 ![](https://github.com/YolandaOctaviane/IncrementalGame-Firebase/blob/Step-2/wiki%20image/Activity%20Diagram.png)
 
 ## 5. Administrative Data
-### 5.1. Firebase
+### 5.1. Firebase account : yolandaoctavi@gmail.com 
 
 ## 5. Other Notes
 Modul ini digunakan untuk mengimplementasikan game Incremental Tugas Studi independent Agate
